@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "lenghth_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\nPlease summmarize the research papper titled \"{paper_input}\" with the following specifications:\nExplnation Style: {style_input}\nExplanation Lenghth: {lenghth_input}\n1. Mathematical Details:\n     - Include relevant mathematical equation if present in the page.add()\n     -Explain the mathematical concept using simple,intuitive code snippet where appliacable.\n2.Analogies\n     -Use relatable is not available in the papper,respond with: \"Insuff9icient information available\" istead of guessing.\n     Ensure the summary is clear,accurate, and aligned with the provided style and length. \n     ",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
